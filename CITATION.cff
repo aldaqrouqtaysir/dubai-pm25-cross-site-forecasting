@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its documented methodology, please cite this repository."
+title: "Environmental AI for Cross-Site Forecasting of PM₂.₅ Readings from Four Dubai Community Sensors: A Leave-One-Site-Out Evaluation"
+type: software
+version: 0.1.0
+date-released: 2026-08-09
+authors:
+  - family-names: "Al Daqrouq"
+    given-names: Taysir
+  - family-names: Balusamy
+    given-names: Balamurugan
+repository-code: "https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting"
+keywords:
+  - PM2.5
+  - environmental AI
+  - time-series forecasting
+  - cross-site transfer
+  - community air sensors
+  - reproducible research

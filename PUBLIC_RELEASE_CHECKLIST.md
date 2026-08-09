@@ -2,8 +2,7 @@
 
 Validation date: 2026-08-09
 
-Status: **Local clean-history candidate only; public release is not yet
-authorized.**
+Status: **Approved for controlled public release on 2026-08-09.**
 
 ## Source and history
 
@@ -14,7 +13,8 @@ authorized.**
 - [x] No private `.git` directory or private commit history was copied.
 - [x] Commit metadata uses a GitHub no-reply address rather than a personal
   email address.
-- [x] No Git remote exists and nothing has been pushed.
+- [x] The controlled publication workflow began with no pre-existing Git
+  remote and no previously pushed public history.
 
 ## Scientific and data boundaries
 
@@ -50,14 +50,28 @@ authorized.**
 - [x] Conference-facing evidence-generation code and files.
 - [x] Superseded protocols, archives, caches, and local environments.
 
-## Remaining release gates
+## Completed release gates
 
-- [ ] Review the exact proposed public contents.
-- [ ] Confirm conference and posting-policy compatibility.
-- [ ] Recheck current OpenAQ and upstream-provider terms and attribution.
-- [ ] Select code and documentation licences; keep third-party data licensing
-  separate.
-- [ ] Complete a final human privacy and claims review.
-- [ ] Send the planned brief co-author/supervisor notification.
-- [ ] Create a remote or make the repository public only after all gates above
-  are complete.
+- [x] The exact proposed public contents were reviewed.
+- [x] Conference and posting-policy compatibility was reviewed on the limited
+  basis documented below.
+- [x] Current OpenAQ and upstream-provider terms and attribution were reviewed.
+- [x] Code and documentation licences were selected while keeping third-party
+  data licensing separate.
+- [x] The final privacy and claims review was completed.
+- [x] Co-author/supervisor notification and approval were received.
+- [x] Controlled creation of an initially private remote was authorized, with
+  public visibility permitted only after remote verification and passing CI.
+
+## Conference-policy basis
+
+- No explicit prohibition on a separate public code and methodology repository
+  was identified on the [official DECE website](https://www.dece.ae/) or its
+  [public Call for Papers](https://www.dece.ae/Call%20For%20Papers%20DECE2026.pdf)
+  as reviewed on 2026-08-09. This is not a statement that DECE explicitly
+  approved GitHub publication.
+- The repository excludes all submitted conference artifacts.
+- The structured abstract and poster were submitted, and the conference
+  decision remains pending.
+- Co-author approval for publishing the cleaned repository was received.
+- Publication proceeds only on this limited and documented basis.

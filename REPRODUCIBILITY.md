@@ -2,13 +2,13 @@
 
 ## Scope
 
-This clean-history candidate provides public-facing protocols, implementation,
+This clean-history public repository provides public-facing protocols, implementation,
 synthetic tests, data-structure documentation, and reviewed aggregate evidence.
 It intentionally omits raw API responses, processed observations, row-level
 predictions, private logs, submission artifacts, and the private Git history.
 
 The frozen submitted results belong to the private authoritative record. This
-candidate was curated from source snapshot
+public repository was curated from source snapshot
 `591905fdf8928fbe7ca3584cc951448468dd7172`; that private commit object is not
 part of this repository's fresh history.
 
@@ -29,7 +29,7 @@ deliberately absent.
 
 ## Environment and non-network tests
 
-The successful 117-test public-candidate run used this exact environment:
+The successful 117-test public-repository run used this exact environment:
 
 | Component | Validated version |
 | --- | --- |
@@ -40,7 +40,7 @@ The successful 117-test public-candidate run used this exact environment:
 | Matplotlib | 3.11.1 |
 
 This exact environment was validated. Other compatible versions may be usable,
-but this public-candidate test record does not validate them.
+but this public-repository test record does not validate them.
 
 To create an environment and run the suite:
 
@@ -86,7 +86,7 @@ attributed as required.
 - The aggregate-analysis layer expects generated result tables from a valid
   run.
 
-Consequently, the public candidate supports code audit and synthetic testing
+Consequently, the public repository supports code audit and synthetic testing
 without data, but exact end-to-end execution requires locally obtained inputs
 and integrity artifacts that match the frozen record. The program is designed
 to stop on a mismatch rather than silently produce a different result.

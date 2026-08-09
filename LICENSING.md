@@ -1,27 +1,30 @@
-# Licensing Recommendation
+# Licensing
 
-No repository licence has been granted yet. Publication should wait until the
-project authors and relevant contributors approve the following choices.
+The repository uses separate licences for original software and original
+documentation. These licences do not override third-party terms.
 
-## Code
+| Material | Licence |
+| --- | --- |
+| Original code under `src/` and `tests/` | MIT |
+| Original documentation and project-generated figures | CC BY 4.0 |
+| Third-party data and metadata | Governed by OpenAQ and upstream-provider terms |
+| DECE submission artifacts | Not included in this public repository |
 
-Consider a permissive software licence such as MIT or BSD-3-Clause after
-confirming code ownership and contributor agreement. The selected licence
-should apply only to original code in `src/` and `tests/`, not to third-party
-data or conference materials.
+## Scope boundaries
 
-## Documentation and original figures
+The [MIT License](LICENSE) applies only to original software code under `src/`
+and `tests/`.
 
-Consider a documentation licence such as CC BY 4.0 after confirming authorship,
-conference-posting policy, and whether the included figures may be shared under
-the same terms. State clearly which files the documentation licence covers.
+The [Creative Commons Attribution 4.0 International
+License](LICENSE-DOCUMENTATION) applies only to original repository
+documentation and original project-generated figures, unless a file explicitly
+states otherwise.
 
-## Third-party data
+Neither repository licence applies to OpenAQ or AirGradient data, third-party
+metadata, third-party documentation, submitted conference artifacts, or any
+material excluded from this repository. Third-party data and metadata remain
+subject to the current OpenAQ and upstream-provider terms described in
+[ATTRIBUTION.md](ATTRIBUTION.md). This repository does not redistribute
+measurement rows.
 
-Do not treat a repository licence as permission to redistribute OpenAQ or
-upstream-provider data. This candidate includes no measurement rows. Any future
-data release must separately follow the current OpenAQ terms, attribute OpenAQ,
-preserve required upstream attribution, and comply with the licence metadata
-returned for each source.
-
-This is a project-governance recommendation, not legal advice.
+The licensing boundaries are a project-governance statement, not legal advice.

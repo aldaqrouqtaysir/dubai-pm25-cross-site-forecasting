@@ -1,5 +1,7 @@
 # Environmental AI for Cross-Site Forecasting of PM₂.₅ Readings from Four Dubai Community Sensors: A Leave-One-Site-Out Evaluation
 
+[![Tests](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml)
+
 > Structured abstract and poster submitted to DECE 2026; conference decision pending.
 
 ## Authors
@@ -7,9 +9,9 @@
 - **Taysir Al Daqrouq** — First author; Independent Researcher, Dubai, United Arab Emirates
 - **Balamurugan Balusamy** — Supervisor and co-author; School of Engineering and IT, Manipal Academy of Higher Education, Dubai Campus, Dubai, United Arab Emirates
 
-This local repository is a clean-history public-release candidate. It has not
-yet been published and does not contain the conference submission files, raw
-measurements, processed observations, or row-level predictions.
+This is the clean-history public research repository for the project. It does
+not contain the conference submission files, raw measurements, processed
+observations, or row-level predictions.
 
 ## Research question
 
@@ -83,7 +85,7 @@ record; this repository contains only reviewed aggregate evidence.
 Exact reproduction requires the omitted local data and integrity artifacts to
 match the frozen hashes. API availability, source corrections, and source
 terms may affect future retrievals. No live retrieval or experiment rerun was
-performed while creating this candidate.
+performed while preparing this public repository.
 
 ## Repository structure
 
@@ -104,12 +106,27 @@ the [OpenAQ terms of use](https://docs.openaq.org/about/terms), attribute
 OpenAQ, inspect the licence metadata returned by the API, and follow the terms
 and attribution requirements of each underlying data provider.
 
-See [ATTRIBUTION.md](ATTRIBUTION.md) for the frozen provider/licence audit and
-the remaining contributor-attribution uncertainty.
+See [ATTRIBUTION.md](ATTRIBUTION.md) for the frozen provider, licence, and
+licence-specific attribution record.
 
 The data represent four community-sensor streams during the observed period.
 They are not claimed to be official Dubai air-quality or regulatory-monitoring
 data.
+
+## Licensing and citation
+
+- Original code under `src/` and `tests/` is available under the
+  [MIT License](LICENSE).
+- Original repository documentation and project-generated figures are
+  available under [CC BY 4.0](LICENSE-DOCUMENTATION), unless a file explicitly
+  states otherwise.
+- Third-party data and metadata remain governed by applicable OpenAQ and
+  upstream-provider terms; this repository does not redistribute measurement
+  rows.
+
+See [LICENSING.md](LICENSING.md) for the complete scope boundaries,
+[ATTRIBUTION.md](ATTRIBUTION.md) for data-source attribution, and
+[CITATION.cff](CITATION.cff) for repository citation metadata.
 
 ## Limitations and claim boundaries
 
@@ -127,6 +144,5 @@ call OpenAQ or execute the frozen full-core entry point. Release-safety
 validation additionally checks Markdown links, secrets, personal information,
 status wording, and file size.
 
-Current project status is recorded in [STATUS.md](STATUS.md). The candidate must
-remain local until its exact contents, conference policy, data terms,
-licensing, and public attribution have been reviewed.
+Current project status is recorded in [STATUS.md](STATUS.md). The public release
+does not change the frozen scientific results or the pending DECE 2026 decision.
