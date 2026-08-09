@@ -1,0 +1,217 @@
+target_location_id,target_location_name,horizon_hours,method,feature_set,comparison,available,replicates,lower_95,upper_95,distinct_valid_blocks,manual_review_required
+3092518,Serena,1,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.1966908743503239,-0.0015149799407776724,739,False
+3092518,Serena,1,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,0.0006770863829890898,0.08793100520666561,739,False
+3092518,Serena,1,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.029981815802031565,0.03767490097042311,739,False
+3092518,Serena,1,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-0.23596196748109421,-0.05091201644181629,739,False
+3092518,Serena,1,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,0.02277050799076801,0.10471705973161895,739,False
+3092518,Serena,1,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.018825402695537907,0.041114517509637495,739,False
+3092518,Serena,1,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-0.20652593513238662,-0.02716482296249934,739,False
+3092518,Serena,1,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.012157146965476952,0.09081646863449938,739,False
+3092518,Serena,1,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.0012788088884676144,0.08149333214478599,739,False
+3092518,Serena,1,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.166437250024954,-0.02801500690339852,739,False
+3092518,Serena,1,ridge,F1,persistence_relative_mae_skill,True,2000,0.012589307514079315,0.07361495028745513,739,False
+3092518,Serena,1,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.01638645954095505,0.03979874637546137,739,False
+3092518,Serena,1,ridge,F2,model_mae_minus_persistence_mae,True,2000,-0.21279861419523935,-0.03327573609491739,739,False
+3092518,Serena,1,ridge,F2,persistence_relative_mae_skill,True,2000,0.014824909760243431,0.09322148903774335,739,False
+3092518,Serena,1,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.0014644340036896186,0.024606618539606006,739,False
+3092518,Serena,1,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.18007471379111464,0.026502225132628284,739,False
+3092518,Serena,1,ridge,F3,persistence_relative_mae_skill,True,2000,-0.012156604579958385,0.0787568416438975,739,False
+3092518,Serena,1,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.023198165067097563,0.07124525792119875,739,False
+3092518,Serena,3,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.6902751995369191,-0.1539989881462851,735,False
+3092518,Serena,3,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,0.03230409305165982,0.14029624436683819,735,False
+3092518,Serena,3,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.08211096557049835,0.04273891247430556,735,False
+3092518,Serena,3,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-1.1092966975513445,-0.5143238416287998,735,False
+3092518,Serena,3,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,0.10936346988665052,0.22889537754755276,735,False
+3092518,Serena,3,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.07548392703911913,0.04155541980135912,735,False
+3092518,Serena,3,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-1.1333537266775813,-0.5337921994728103,735,False
+3092518,Serena,3,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.11489884537788675,0.2328133178014841,735,False
+3092518,Serena,3,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.08719229264923009,0.06674265264485131,735,False
+3092518,Serena,3,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.7554283657563247,-0.32676953540151743,735,False
+3092518,Serena,3,ridge,F1,persistence_relative_mae_skill,True,2000,0.06784102525361123,0.1594363337205296,735,False
+3092518,Serena,3,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.02142994548550725,0.09444650526189972,735,False
+3092518,Serena,3,ridge,F2,model_mae_minus_persistence_mae,True,2000,-1.0566284225805007,-0.4231318957974502,735,False
+3092518,Serena,3,ridge,F2,persistence_relative_mae_skill,True,2000,0.09126096075179836,0.21696297024984856,735,False
+3092518,Serena,3,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.04097211934814754,0.038915732052628965,735,False
+3092518,Serena,3,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.8608319303851307,-0.23280090369895937,735,False
+3092518,Serena,3,ridge,F3,persistence_relative_mae_skill,True,2000,0.05007200115219515,0.17640519249872152,735,False
+3092518,Serena,3,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.10611834674806789,0.3727372474105154,735,False
+3092518,Serena,6,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-1.5533063282345547,-0.6197446964301222,729,False
+3092518,Serena,6,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,0.0873609168348463,0.21395228881307898,729,False
+3092518,Serena,6,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.017663003506550524,0.13066797074126013,729,False
+3092518,Serena,6,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-2.5663720455055583,-1.365520595502868,729,False
+3092518,Serena,6,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,0.2037951968084641,0.3424844228106192,729,False
+3092518,Serena,6,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.08923731671370674,0.07243540958465895,729,False
+3092518,Serena,6,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-2.5767238856531867,-1.431417788277641,729,False
+3092518,Serena,6,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.21185688933337002,0.3473180051689119,729,False
+3092518,Serena,6,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.04384037565188013,0.19644048126742866,729,False
+3092518,Serena,6,ridge,F1,model_mae_minus_persistence_mae,True,2000,-1.8530821351663704,-0.8148371693130488,729,False
+3092518,Serena,6,ridge,F1,persistence_relative_mae_skill,True,2000,0.12067297474374485,0.25444405676135884,729,False
+3092518,Serena,6,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.027422929551441634,0.16294591209313972,729,False
+3092518,Serena,6,ridge,F2,model_mae_minus_persistence_mae,True,2000,-2.3015507777572886,-1.0501024762703561,729,False
+3092518,Serena,6,ridge,F2,persistence_relative_mae_skill,True,2000,0.15536215375915852,0.3143868810108332,729,False
+3092518,Serena,6,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.016377070534741845,0.16388832934030784,729,False
+3092518,Serena,6,ridge,F3,model_mae_minus_persistence_mae,True,2000,-1.8995201696100388,-0.5214396712337173,729,False
+3092518,Serena,6,ridge,F3,persistence_relative_mae_skill,True,2000,0.07762041645365517,0.25393908860989867,729,False
+3092518,Serena,6,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.418899010741607,0.8556102350189738,729,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.15790555891777694,0.05143681965228579,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,-0.022357727644002894,0.06556506581398842,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.005255635999945207,0.07218119783915236,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-0.1798795800726479,0.06638147325548983,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,-0.030171632151572453,0.07266348667106966,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.010662371082781508,0.07076010109911005,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-0.20945090902465882,-0.0006202851416078418,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.0002696221695542209,0.08593658324647219,978,False
+3099020,Dubai Motor City,1,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.021697169395726877,0.04633081223250974,978,False
+3099020,Dubai Motor City,1,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.10927257870660097,0.05920491460169971,978,False
+3099020,Dubai Motor City,1,ridge,F1,persistence_relative_mae_skill,True,2000,-0.026740107117802524,0.04533386574474049,978,False
+3099020,Dubai Motor City,1,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.021126352023865723,0.04056777405307136,978,False
+3099020,Dubai Motor City,1,ridge,F2,model_mae_minus_persistence_mae,True,2000,-0.1444332456264382,0.08479519530468022,978,False
+3099020,Dubai Motor City,1,ridge,F2,persistence_relative_mae_skill,True,2000,-0.03822794607656836,0.058141113808339556,978,False
+3099020,Dubai Motor City,1,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.02257605747321062,0.04154582546024795,978,False
+3099020,Dubai Motor City,1,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.14032568707533516,0.08927857183383861,978,False
+3099020,Dubai Motor City,1,ridge,F3,persistence_relative_mae_skill,True,2000,-0.040320822232542644,0.056042016142108984,978,False
+3099020,Dubai Motor City,1,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.017268650373799453,0.04017574578868169,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.3210401098086868,0.23602476081306928,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,-0.047824418177828745,0.06396455650354711,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.0038528015465940646,0.08565937280553106,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-0.5213564557724664,0.16310411477144376,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,-0.0348039390255646,0.10173738122529385,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.057383596328810335,0.16533129882781,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-0.6301994381693601,0.021238445140012698,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,-0.004333460348319145,0.12573989848148714,978,False
+3099020,Dubai Motor City,3,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.029740419186732158,0.13199633689321758,978,False
+3099020,Dubai Motor City,3,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.5692909108878476,-0.04861767149167686,978,False
+3099020,Dubai Motor City,3,ridge,F1,persistence_relative_mae_skill,True,2000,0.010369841620191644,0.11174139918405813,978,False
+3099020,Dubai Motor City,3,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.0018166871827371756,0.034981356717972215,978,False
+3099020,Dubai Motor City,3,ridge,F2,model_mae_minus_persistence_mae,True,2000,-0.7065390483135985,0.052968877741195595,978,False
+3099020,Dubai Motor City,3,ridge,F2,persistence_relative_mae_skill,True,2000,-0.011832881540552138,0.13578077311027573,978,False
+3099020,Dubai Motor City,3,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.018331649694611783,0.05211320848420229,978,False
+3099020,Dubai Motor City,3,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.7820099562046361,-0.008082363214586559,978,False
+3099020,Dubai Motor City,3,ridge,F3,persistence_relative_mae_skill,True,2000,0.0017773459474182158,0.14937063194390873,978,False
+3099020,Dubai Motor City,3,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.01328401543499913,0.046747285244653124,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-1.1991184062472786,-0.2498805795659806,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,0.03732215070544803,0.16133967616964964,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.022389478913971937,0.10284206385204105,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-1.5397404580290448,-0.16909107147563748,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,0.026314475796495006,0.20158011676761953,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.031937132618490495,0.14514126509195427,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-1.8374681069239762,-0.5912530012899411,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.08897450007954756,0.23950294312983464,978,False
+3099020,Dubai Motor City,6,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.043077160612264985,0.19891762424366827,978,False
+3099020,Dubai Motor City,6,ridge,F1,model_mae_minus_persistence_mae,True,2000,-1.3805355685275849,-0.3864265920326518,978,False
+3099020,Dubai Motor City,6,ridge,F1,persistence_relative_mae_skill,True,2000,0.05630934047869227,0.18673316503960163,978,False
+3099020,Dubai Motor City,6,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.026958332258817587,0.032281164366685704,978,False
+3099020,Dubai Motor City,6,ridge,F2,model_mae_minus_persistence_mae,True,2000,-1.6606566820591555,-0.31694750123319265,978,False
+3099020,Dubai Motor City,6,ridge,F2,persistence_relative_mae_skill,True,2000,0.046824798334633884,0.21763589178131612,978,False
+3099020,Dubai Motor City,6,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.004257345307199478,0.0906891774271854,978,False
+3099020,Dubai Motor City,6,ridge,F3,model_mae_minus_persistence_mae,True,2000,-1.7963510617184837,-0.3208530636131151,978,False
+3099020,Dubai Motor City,6,ridge,F3,persistence_relative_mae_skill,True,2000,0.04942598969519653,0.23559672941880866,978,False
+3099020,Dubai Motor City,6,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.001314783897393923,0.05368544782536504,978,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.1970467876241777,0.025345030194935784,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,-0.01058538462614168,0.07558754535719385,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.03222207367519851,0.010630067790430197,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-0.2252156902751823,-0.023902735774598494,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,0.010132495194245719,0.08752743614718468,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.050522710734760334,0.014260634783272849,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-0.23596244812667302,-0.0205165393548453,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.009005072157507463,0.08994985401061541,926,False
+5531836,Dubai Silicon Oasis,1,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.03499202820571033,0.04247927906418219,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.08356118947402923,0.0997441283641069,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F1,persistence_relative_mae_skill,True,2000,-0.03982448241557445,0.033357035440786144,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.02993734388195961,0.054154206871990115,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F2,model_mae_minus_persistence_mae,True,2000,-0.1259911533936092,0.08038988955597659,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F2,persistence_relative_mae_skill,True,2000,-0.0346011098242133,0.04954213193263949,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.03202095198656425,0.05542835735986741,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.1127056618125195,0.10808374362778812,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F3,persistence_relative_mae_skill,True,2000,-0.04604096158592867,0.04396162701909284,926,False
+5531836,Dubai Silicon Oasis,1,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.03644080794914417,0.06577903424562415,926,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.41968700582525986,0.24185258994273745,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,-0.04764405082402133,0.07954092217158659,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.05876805303617923,0.03651936145949966,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-0.7013501494446315,0.05979522342418143,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,-0.012508808347522354,0.12871277556388871,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.06056236426224271,0.03975418418203708,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-0.6874097241879239,0.06375427431040627,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,-0.013196021923360468,0.12730110195487732,924,False
+5531836,Dubai Silicon Oasis,3,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.06621927947641945,0.12823552649791586,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.5612385061569394,0.04394129495666564,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F1,persistence_relative_mae_skill,True,2000,-0.00874394601488173,0.10371948403980419,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.0033026607379023076,0.03575685635750101,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F2,model_mae_minus_persistence_mae,True,2000,-0.7606982638764829,-0.009407601110552643,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F2,persistence_relative_mae_skill,True,2000,0.002061206000963159,0.1388761766862141,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.011185007070679553,0.04217419471942335,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.7203134490276493,0.10167891685652129,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F3,persistence_relative_mae_skill,True,2000,-0.021271368349516873,0.13055261594961376,924,False
+5531836,Dubai Silicon Oasis,3,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.04117083454195718,0.13673419725154684,924,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-1.5302641686913865,-0.32106919879189105,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,0.04391736277315059,0.19853124226266483,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.01596437956964738,0.10888840359933695,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-1.8942575299865183,-0.35543663081393184,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,0.050482850285846086,0.23761765696639492,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.059470875316220397,0.06910668815549231,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-1.9444908577363993,-0.49339185094905785,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.07027436425499267,0.24230778902756003,921,False
+5531836,Dubai Silicon Oasis,6,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.14238863893499507,0.11482323378291413,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F1,model_mae_minus_persistence_mae,True,2000,-1.7009316346362224,-0.470908047461781,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F1,persistence_relative_mae_skill,True,2000,0.06564739995551849,0.2160057824017863,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.009844714612877814,0.0321979468982931,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F2,model_mae_minus_persistence_mae,True,2000,-1.8963677842262696,-0.46093121200613185,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F2,persistence_relative_mae_skill,True,2000,0.06644624441974019,0.24448823925320542,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.009178770068996566,0.0668373610198826,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F3,model_mae_minus_persistence_mae,True,2000,-1.935342903381451,-0.31382722086261394,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F3,persistence_relative_mae_skill,True,2000,0.04802533435285798,0.2418754284770365,921,False
+5531836,Dubai Silicon Oasis,6,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.03831141898464256,0.1899208577898758,921,False
+5774561,The Greens,1,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.26510217755823096,0.017555562504889682,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,-0.006032155099389779,0.07372011871132697,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.0028072112671940538,0.078224313202101,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-0.19578775600398582,0.16856915266262032,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,-0.055497338333617044,0.05558526666057551,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.019712327134439944,0.11324791987309615,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-0.18327544533739745,0.16360462146485796,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,-0.054405384671064795,0.05068781651458603,978,False
+5774561,The Greens,1,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.061708391795109965,0.17501505729707037,978,False
+5774561,The Greens,1,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.06149974698452437,0.12604642558420004,978,False
+5774561,The Greens,1,ridge,F1,persistence_relative_mae_skill,True,2000,-0.039265228830330866,0.01834780263824535,978,False
+5774561,The Greens,1,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.04781945926136423,0.08668583153223701,978,False
+5774561,The Greens,1,ridge,F2,model_mae_minus_persistence_mae,True,2000,-0.0932323066736948,0.14129739376776054,978,False
+5774561,The Greens,1,ridge,F2,persistence_relative_mae_skill,True,2000,-0.047239302479061086,0.026507577207514198,978,False
+5774561,The Greens,1,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.049424091921030436,0.08467251807369576,978,False
+5774561,The Greens,1,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.08242565417338685,0.1610316603300793,978,False
+5774561,The Greens,1,ridge,F3,persistence_relative_mae_skill,True,2000,-0.0533613466607702,0.02447507117480115,978,False
+5774561,The Greens,1,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.03103648063385662,0.07680262598593719,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-0.795059356485585,0.29789150290994326,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,-0.04733848187381729,0.10251833354268047,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.04576237589093009,0.24682082428464316,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-0.9145467167721968,0.20777506710350332,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,-0.032879150970308246,0.11798490726596261,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.052684934513210546,0.19950670490265995,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-0.8675412700481823,0.30474939335226336,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,-0.0499148729433929,0.11240486429225192,978,False
+5774561,The Greens,3,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.02879990715466252,0.2419720483122201,978,False
+5774561,The Greens,3,ridge,F1,model_mae_minus_persistence_mae,True,2000,-0.6697787515280206,0.0019419301359017624,978,False
+5774561,The Greens,3,ridge,F1,persistence_relative_mae_skill,True,2000,-0.0002850997650690854,0.09350084546579585,978,False
+5774561,The Greens,3,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.0017238650493112797,0.05190882249119883,978,False
+5774561,The Greens,3,ridge,F2,model_mae_minus_persistence_mae,True,2000,-0.8510089177230381,0.0316913536335091,978,False
+5774561,The Greens,3,ridge,F2,persistence_relative_mae_skill,True,2000,-0.005328099202653373,0.11568434146042196,978,False
+5774561,The Greens,3,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.017100574986866745,0.049140353309068054,978,False
+5774561,The Greens,3,ridge,F3,model_mae_minus_persistence_mae,True,2000,-0.8444902224387376,0.07467630322016654,978,False
+5774561,The Greens,3,ridge,F3,persistence_relative_mae_skill,True,2000,-0.013142060507868519,0.11304008220144136,978,False
+5774561,The Greens,3,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.012420954089633484,0.09883637721345623,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F1,model_mae_minus_persistence_mae,True,2000,-1.7883992664435366,-0.18009080612901823,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F1,persistence_relative_mae_skill,True,2000,0.020207823518251254,0.16958252422399148,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.02068974784437909,0.25551583858226207,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F2,model_mae_minus_persistence_mae,True,2000,-2.243964545470887,-0.27105197403366454,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F2,persistence_relative_mae_skill,True,2000,0.031241545224255454,0.20475433842582622,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.0832998661262496,0.3927385160042088,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F3,model_mae_minus_persistence_mae,True,2000,-2.1685260120387864,-0.2516736993300323,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F3,persistence_relative_mae_skill,True,2000,0.0290194187098959,0.1984383687582471,978,False
+5774561,The Greens,6,histogram_gradient_boosting,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.07060939415935856,0.23615043107190167,978,False
+5774561,The Greens,6,ridge,F1,model_mae_minus_persistence_mae,True,2000,-1.7852840675096644,-0.3320357935751269,978,False
+5774561,The Greens,6,ridge,F1,persistence_relative_mae_skill,True,2000,0.038351528030787715,0.16991690793117478,978,False
+5774561,The Greens,6,ridge,F1,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.01734507605142408,0.0336860996869114,978,False
+5774561,The Greens,6,ridge,F2,model_mae_minus_persistence_mae,True,2000,-2.1606232998518635,-0.46534206925616733,978,False
+5774561,The Greens,6,ridge,F2,persistence_relative_mae_skill,True,2000,0.054582164183289865,0.2038043543736037,978,False
+5774561,The Greens,6,ridge,F2,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,-0.04825176310014356,0.04988956393637366,978,False
+5774561,The Greens,6,ridge,F3,model_mae_minus_persistence_mae,True,2000,-1.987087501988537,-0.10703517474434679,978,False
+5774561,The Greens,6,ridge,F3,persistence_relative_mae_skill,True,2000,0.012612193844212824,0.18349809085947122,978,False
+5774561,The Greens,6,ridge,F3,target_excluded_mae_minus_seen_site_pooled_mae,True,2000,0.026525011839847634,0.2350891952647413,978,False

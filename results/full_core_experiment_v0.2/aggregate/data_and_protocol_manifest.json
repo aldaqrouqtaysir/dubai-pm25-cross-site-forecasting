@@ -1,0 +1,22 @@
+{
+  "authoritative_first_pilot_commit": "e626449",
+  "created_utc": "2026-07-29T01:52:16.189382Z",
+  "credential_fields_included": false,
+  "frozen_data_run_id": "20260728T134212Z",
+  "full_core_protocol": "protocols/full_core_experiment_v0.2.md",
+  "full_core_protocol_commit": "edfb7e4",
+  "full_core_protocol_sha256": "ad783546f850ae200cba7ca2baa5527268f7a2c60645e13e69ee9e9a3801a1d3",
+  "processed_data_file": "data/processed/runs/20260728T134212Z/sensor_context_hourly_analysis_ready.csv",
+  "processed_data_sha256": "e9169b815f9843c58b2abd170979560e620842c99628fdfa466f0cd119715b3c",
+  "raw_long_file": "data/raw/runs/20260728T134212Z/openaq_sensor_context_hourly_long.csv",
+  "raw_long_sha256": "ea3d1be0bb095077ccba7ceb27759d074575ce871520cc6dc2b7615b0cff722c",
+  "result_run_id": "first-full-core-run",
+  "retrieval_manifest_run_id": "20260728T134212Z",
+  "runtime": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "python": "3.13.14",
+    "scikit_learn": "1.9.0"
+  }
+}
