@@ -1,7 +1,7 @@
 # Licensing Recommendation
 
 No repository licence has been granted yet. Publication should wait until the
-project owner and relevant contributors approve the following choices.
+project authors and relevant contributors approve the following choices.
 
 ## Code
 

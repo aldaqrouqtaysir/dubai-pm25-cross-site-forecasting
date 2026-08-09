@@ -1,6 +1,11 @@
-# Environmental AI for Cross-Site Forecasting of PM2.5 Readings from Four Dubai Community Sensors: A Leave-One-Site-Out Evaluation
+# Environmental AI for Cross-Site Forecasting of PM₂.₅ Readings from Four Dubai Community Sensors: A Leave-One-Site-Out Evaluation
 
 > Structured abstract and poster submitted to DECE 2026; conference decision pending.
+
+## Authors
+
+- **Taysir Al Daqrouq** — First author; Independent Researcher, Dubai, United Arab Emirates
+- **Balamurugan Balusamy** — Supervisor and co-author; School of Engineering and IT, Manipal Academy of Higher Education, Dubai Campus, Dubai, United Arab Emirates
 
 This local repository is a clean-history public-release candidate. It has not
 yet been published and does not contain the conference submission files, raw
@@ -11,6 +16,14 @@ measurements, processed observations, or row-level predictions.
 Can lightweight models developed without the current target site improve
 direct one-, three-, and six-hour forecasts of readings reported by four
 community-operated low-cost PM2.5 sensors in Dubai, relative to persistence?
+
+## Data scope
+
+- Retrieval interval: 2025-10-01 through 2026-07-28 UTC.
+- 84,417 raw long-format rows and 28,800 processed site-hours.
+- Four streams: Dubai Motor City, Serena, Dubai Silicon Oasis, and The Greens.
+- Approximately 97–99% post-QC PM₂.₅ availability across the four streams.
+- No interpolation, forward fill, backward fill, or model-based imputation.
 
 ## Evaluation design
 
@@ -91,6 +104,9 @@ the [OpenAQ terms of use](https://docs.openaq.org/about/terms), attribute
 OpenAQ, inspect the licence metadata returned by the API, and follow the terms
 and attribution requirements of each underlying data provider.
 
+See [ATTRIBUTION.md](ATTRIBUTION.md) for the frozen provider/licence audit and
+the remaining contributor-attribution uncertainty.
+
 The data represent four community-sensor streams during the observed period.
 They are not claimed to be official Dubai air-quality or regulatory-monitoring
 data.
@@ -106,9 +122,10 @@ period. See [claim_boundaries.md](claim_boundaries.md).
 
 ## Testing and project status
 
-The included tests use synthetic fixtures and do not call OpenAQ or execute the
-frozen full-core entry point. Release-safety validation additionally checks
-Markdown links, secrets, personal information, status wording, and file size.
+The curated public suite contains 117 synthetic non-network tests. They do not
+call OpenAQ or execute the frozen full-core entry point. Release-safety
+validation additionally checks Markdown links, secrets, personal information,
+status wording, and file size.
 
 Current project status is recorded in [STATUS.md](STATUS.md). The candidate must
 remain local until its exact contents, conference policy, data terms,

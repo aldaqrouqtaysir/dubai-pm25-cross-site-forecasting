@@ -23,25 +23,38 @@ each horizon.
 The fixed HGB-F3 comparison is retained as a stable descriptive reference, not
 as a winning or final model:
 
-| Horizon | Macro MAE | Macro persistence-relative MAE skill | Positive sites |
+| Horizon | Macro MAE (µg/m³) | Macro persistence-relative MAE skill | Positive sites |
 | --- | ---: | ---: | ---: |
 | 1 hour | 2.48 | 4.0% | 4/4 |
 | 3 hours | 4.97 | 8.7% | 4/4 |
 | 6 hours | 6.44 | 18.5% | 4/4 |
 
+### Mean fixed HGB-F3 transfer penalty
+
+Transfer penalty is target-excluded MAE − seen-site pooled MAE, averaged across
+the four held-out sites.
+
+| Horizon | Mean transfer penalty (µg/m³) |
+| --- | ---: |
+| 1 hour | 0.04 |
+| 3 hours | 0.05 |
+| 6 hours | 0.07 |
+
+These values are descriptive and do not establish a causal effect.
+
 ## Site variation, uncertainty, and sensitivities
 
 - One-hour site-level consistency was weaker than at three and six hours.
-- Forty-one site–horizon–configuration paired-bootstrap skill intervals were
-  fully above zero. No macro bootstrap was defined, so no macro-level
-  statistical-significance claim is made.
-- Fifteen target-excluded site–horizon–configuration results crossed the
-  frozen substantial-bias deterioration threshold. Improved MAE therefore does
-  not necessarily mean improved calibration.
+- 41/72 site-level paired 95% bootstrap skill intervals were wholly above zero.
+  No macro bootstrap was performed, so no macro-level statistical-significance
+  claim is made.
+- 15/72 target-excluded site–horizon–configuration results crossed the
+  prespecified worsening-absolute-mean-bias threshold. Improved MAE did not
+  necessarily imply lower absolute mean bias.
 - Retaining flagged zero flatlines did not change whether all six macro skills
   were positive at any horizon.
-- The cross-site-complete-timestamp sensitivity changed that all-six-positive
-  conclusion at one hour, but not at three or six hours.
+- In the cross-site-complete-timestamp sensitivity, positive macro skills were
+  observed for 5/6 configurations at 1 hour, 6/6 at 3 hours, and 6/6 at 6 hours.
 
 Transfer penalties and uncertainty intervals are descriptive for the observed
 sites and period; they do not establish general performance across Dubai or

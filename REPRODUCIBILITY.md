@@ -21,14 +21,28 @@ part of this repository's fresh history.
 | Processed hourly table, not included | `e9169b815f9843c58b2abd170979560e620842c99628fdfa466f0cd119715b3c` |
 | Raw long-format table, not included | `ea3d1be0bb095077ccba7ceb27759d074575ce871520cc6dc2b7615b0cff722c` |
 
-The two protocol files are byte-identical copies because the frozen runners
-verify these hashes. Historical administrative references inside them are
-explained in [protocols/README.md](protocols/README.md); the referenced private
-records are deliberately absent.
+Each public protocol file is byte-identical to its corresponding frozen file in
+the private authoritative repository; the recorded hashes verify that identity.
+Historical administrative references inside them are explained in
+[protocols/README.md](protocols/README.md); the referenced private records are
+deliberately absent.
 
 ## Environment and non-network tests
 
-Use Python 3.11 or newer:
+The successful 117-test public-candidate run used this exact environment:
+
+| Component | Validated version |
+| --- | --- |
+| Python | 3.13.14 |
+| NumPy | 2.5.1 |
+| pandas | 3.0.5 |
+| scikit-learn | 1.9.0 |
+| Matplotlib | 3.11.1 |
+
+This exact environment was validated. Other compatible versions may be usable,
+but this public-candidate test record does not validate them.
+
+To create an environment and run the suite:
 
 ```powershell
 python -m venv .venv
@@ -38,7 +52,7 @@ $env:PYTHONDONTWRITEBYTECODE = "1"
 Remove-Item Env:PYTHONDONTWRITEBYTECODE
 ```
 
-The included tests use synthetic fixtures. They do not call the OpenAQ API,
+The 117 included tests use synthetic fixtures. They do not call the OpenAQ API,
 download data, or run the frozen experiment entry points.
 
 ## Independent data access
