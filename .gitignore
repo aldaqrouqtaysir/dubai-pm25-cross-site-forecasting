@@ -1,0 +1,52 @@
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+credentials.*
+*.log
+
+# Raw and processed observations
+data/raw/
+data/processed/
+data/manifests/sensor_identity_manifest.csv
+data/manifests/discovered_sensor_inventory.csv
+data/feasibility/
+
+# Generated experiment outputs; the reviewed aggregate snapshot is retained
+results/minimum_pilot_v0.2/
+results/full_core_experiment_v0.2/*
+!results/full_core_experiment_v0.2/aggregate/
+!results/full_core_experiment_v0.2/aggregate/**
+
+# Private/internal records and submission artifacts
+AI_USAGE_LOG.md
+decision_log.md
+research_log.md
+SUBMISSION_RECORD.md
+docs/internal/
+supervisor/
+artifacts/
+abstract/
+*.pdf
+*.pptx
+*.docx
+
+# Archives, environments, caches, and editor files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
