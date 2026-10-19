@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml)
 
-> Structured abstract and poster submitted to DECE 2026; conference decision pending.
+> **Accepted for poster presentation at [IFIP-IoT 2026](https://www.ifip-iotconference.org/cfpos.php)** — the 9th IFIP Internet of Things Conference, UAEU, Al Ain, 11–13 November 2026.
 
 ## Authors
 
@@ -144,5 +144,6 @@ call OpenAQ or execute the frozen full-core entry point. Release-safety
 validation additionally checks Markdown links, secrets, personal information,
 status wording, and file size.
 
-Current project status is recorded in [STATUS.md](STATUS.md). The public release
-does not change the frozen scientific results or the pending DECE 2026 decision.
+Current project status is recorded in [STATUS.md](STATUS.md). The work has
+been accepted for poster presentation at IFIP-IoT 2026. The separate DECE 2026
+abstract and poster submission remains pending. The scientific results remain frozen.
