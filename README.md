@@ -1,4 +1,4 @@
-# Environmental AI for Cross-Site Forecasting of PM₂.₅ Readings from Four Dubai Community Sensors: A Leave-One-Site-Out Evaluation
+# Dubai PM₂.₅ Cross-Site Forecasting
 
 [![Tests](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml)
 
@@ -9,9 +9,18 @@
 - **Taysir Al Daqrouq** — First author; Independent Researcher, Dubai, United Arab Emirates
 - **Balamurugan Balusamy** — Supervisor and co-author; School of Engineering and IT, Manipal Academy of Higher Education, Dubai Campus, Dubai, United Arab Emirates
 
-This is the clean-history public research repository for the project. It does
-not contain the conference submission files, raw measurements, processed
-observations, or row-level predictions.
+This first-author study tests whether lightweight models trained on three
+community sensors can improve short-horizon forecasts at a fourth. It combines
+data-quality checks, chronological cross-site evaluation, and comparisons
+against simple baselines.
+
+**Start here:** [Results and interpretation](RESULTS.md) ·
+[Aggregate tables and figures](results/full_core_experiment_v0.2/aggregate/README.md) ·
+[Reproduction guide](REPRODUCIBILITY.md)
+
+This public repository contains research code, protocols, and reviewed
+aggregate evidence. Conference submission files, raw measurements, processed
+observations, and row-level predictions are maintained separately.
 
 ## Research question
 
@@ -63,8 +72,10 @@ The principal result covers all six target-excluded learned configurations:
 
 The [results summary](RESULTS.md) also reports the fixed HGB-F3 comparison,
 site variation, uncertainty, sensitivity checks, transfer penalties, and bias
-limitations. These are frozen submitted results from the private authoritative
-record; this repository contains only reviewed aggregate evidence.
+limitations. The included tables and figures preserve the frozen submitted
+results; no experiments were rerun for this documentation update.
+
+![Persistence-relative MAE skill by held-out site, forecast horizon, and model configuration](results/full_core_experiment_v0.2/aggregate/site_horizon_skill_plot.png)
 
 ## Reproducibility
 

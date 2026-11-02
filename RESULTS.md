@@ -45,7 +45,7 @@ These values are descriptive and do not establish a causal effect.
 ## Site variation, uncertainty, and sensitivities
 
 - One-hour site-level consistency was weaker than at three and six hours.
-- 41/72 site-level paired 95% bootstrap skill intervals were wholly above zero.
+- 41/72 site-level paired 95% moving-block bootstrap skill intervals were wholly above zero.
   No macro bootstrap was performed, so no macro-level statistical-significance
   claim is made.
 - 15/72 target-excluded site–horizon–configuration results crossed the
