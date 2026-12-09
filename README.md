@@ -1,22 +1,17 @@
 # Dubai PM₂.₅ Cross-Site Forecasting
 
+Can a model trained on three community sensors improve forecasts at a fourth? In this first-author study, six Ridge and histogram gradient-boosting configurations reduced **six-hour mean absolute error by 12.1–18.5%**, averaged across four held-out Dubai sites, compared with carrying forward the latest reading. Each target site was excluded from model fitting and selection. Its observations up to forecast time were available as inputs.
+
+[**Results and interpretation**](RESULTS.md) · [Aggregate figures and tables](results/full_core_experiment_v0.2/aggregate/README.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Geospatial companion notebook](https://github.com/aldaqrouqtaysir/dubai-geospatial-grid-demo)
+
 [![Tests](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml)
 
-> **Accepted for poster presentation at [IFIP-IoT 2026](https://www.ifip-iotconference.org/cfpos.php)** — the 9th IFIP Internet of Things Conference, UAEU, Al Ain, 11–13 November 2026.
+Accepted for poster presentation at [IFIP-IoT 2026](https://www.ifip-iotconference.org/cfpos.php) in Al Ain, UAE.
 
 ## Authors
 
 - **Taysir Al Daqrouq** — First author; Independent Researcher, Dubai, United Arab Emirates
 - **Balamurugan Balusamy** — Supervisor and co-author; School of Engineering and IT, Manipal Academy of Higher Education, Dubai Campus, Dubai, United Arab Emirates
-
-This first-author study tests whether lightweight models trained on three
-community sensors can improve short-horizon forecasts at a fourth. It combines
-data-quality checks, chronological cross-site evaluation, and comparisons
-against simple baselines.
-
-**Start here:** [Results and interpretation](RESULTS.md) ·
-[Aggregate tables and figures](results/full_core_experiment_v0.2/aggregate/README.md) ·
-[Reproduction guide](REPRODUCIBILITY.md)
 
 This public repository contains research code, protocols, and reviewed
 aggregate evidence. Conference submission files, raw measurements, processed
