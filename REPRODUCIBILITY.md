@@ -3,7 +3,7 @@
 ## Scope
 
 This clean-history public repository provides public-facing protocols, implementation,
-synthetic tests, data-structure documentation, and reviewed aggregate evidence.
+network-free tests, data-structure documentation, and reviewed aggregate evidence.
 It intentionally omits raw API responses, processed observations, row-level
 predictions, private logs, submission artifacts, and the private Git history.
 
@@ -42,6 +42,13 @@ The successful 117-test public-repository run used this exact environment:
 This exact environment was validated. Other compatible versions may be usable,
 but this public-repository test record does not validate them.
 
+The December 2026 documentation update added `tests/test_published_claims.py`
+(5 tests that check the README's headline numbers against the saved aggregate
+tables), bringing the suite to 122 tests. On 2026-12-09 all 122 passed with
+warnings treated as errors under Python 3.12.16, NumPy 2.5.5, pandas 3.1.2,
+scikit-learn 1.9.1 and Matplotlib 3.11.2. GitHub Actions runs the suite on
+Python 3.13.
+
 To create an environment and run the suite:
 
 ```powershell
@@ -52,8 +59,9 @@ $env:PYTHONDONTWRITEBYTECODE = "1"
 Remove-Item Env:PYTHONDONTWRITEBYTECODE
 ```
 
-The 117 included tests use synthetic fixtures. They do not call the OpenAQ API,
-download data, or run the frozen experiment entry points.
+All included tests use synthetic fixtures or the saved aggregate tables. They
+do not call the OpenAQ API, download data, or run the frozen experiment entry
+points.
 
 ## Independent data access
 

@@ -5,15 +5,15 @@ documentation. These licences do not override third-party terms.
 
 | Material | Licence |
 | --- | --- |
-| Original code under `src/` and `tests/` | MIT |
+| Original code under `src/`, `tests/` and `scripts/` | MIT |
 | Original documentation and project-generated figures | CC BY 4.0 |
 | Third-party data and metadata | Governed by OpenAQ and upstream-provider terms |
 | DECE submission artifacts | Not included in this public repository |
 
 ## Scope boundaries
 
-The [MIT License](LICENSE) applies only to original software code under `src/`
-and `tests/`.
+The [MIT License](LICENSE) applies only to original software code under `src/`,
+`tests/` and `scripts/`.
 
 The [Creative Commons Attribution 4.0 International
 License](LICENSE-DOCUMENTATION) applies only to original repository

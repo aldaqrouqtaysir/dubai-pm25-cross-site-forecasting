@@ -1,155 +1,167 @@
-# Dubai PM₂.₅ Cross-Site Forecasting
-
-Can a model trained on three community sensors improve forecasts at a fourth? In this first-author study, six Ridge and histogram gradient-boosting configurations reduced **six-hour mean absolute error by 12.1–18.5%**, averaged across four held-out Dubai sites, compared with carrying forward the latest reading. Each target site was excluded from model fitting and selection. Its observations up to forecast time were available as inputs.
-
-[**Results and interpretation**](RESULTS.md) · [Aggregate figures and tables](results/full_core_experiment_v0.2/aggregate/README.md) · [Reproduction guide](REPRODUCIBILITY.md) · [Geospatial companion notebook](https://github.com/aldaqrouqtaysir/dubai-geospatial-grid-demo)
+# Cross-Site PM₂.₅ Forecasting Across Four Dubai Community Air-Quality Sensors
 
 [![Tests](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/aldaqrouqtaysir/dubai-pm25-cross-site-forecasting/actions/workflows/tests.yml)
 
-Accepted for poster presentation at [IFIP-IoT 2026](https://www.ifip-iotconference.org/cfpos.php) in Al Ain, UAE.
+**Third place in the Best Poster Award** at [IFIP-IoT 2026](https://www.ifip-iotconference.org/cfpos.php), Al Ain, UAE.
 
-## Authors
+Can a model trained on three community sensors improve forecasts at a fourth?
+In this first-author study, six Ridge and histogram gradient-boosting
+configurations reduced **six-hour mean absolute error by 12.1–18.5%**, averaged
+across four held-out Dubai sites, versus carrying forward the latest reading.
+The study uses chronological splits and direct 1-, 3- and 6-hour forecasts.
+
+**Authors**
 
 - **Taysir Al Daqrouq** — First author; Independent Researcher, Dubai, United Arab Emirates
 - **Prof. Balamurugan Balusamy** — Supervisor and co-author; School of Engineering and IT, Manipal Academy of Higher Education, Dubai Campus, Dubai, United Arab Emirates
 
-This public repository contains research code, protocols, and reviewed
-aggregate evidence. Conference submission files, raw measurements, processed
-observations, and row-level predictions are maintained separately.
+**Jump to:** [Results](#results) · [Evaluation design](#evaluation-design) ·
+[Engineering](#engineering-and-reproducibility) · [Quickstart](#quickstart) ·
+[Limitations](#limitations) · [Full results write-up](RESULTS.md) ·
+[Geospatial companion notebook](https://github.com/aldaqrouqtaysir/dubai-geospatial-grid-demo)
 
-## Research question
+## Results
 
-Can lightweight models developed without the current target site improve
-direct one-, three-, and six-hour forecasts of readings reported by four
-community-operated low-cost PM2.5 sensors in Dubai, relative to persistence?
+Skill is the reduction in mean absolute error (MAE) relative to persistence,
+which repeats the latest reading: `skill = 1 − model MAE / persistence MAE`.
+It is computed at each held-out site, then averaged equally across the four
+sites (macro skill).
 
-## Data scope
+| Horizon | Macro skill across the six configurations | Configurations improving at all four held-out sites |
+| --- | ---: | ---: |
+| 1 hour | 1.0%–4.0% | 3/6 |
+| 3 hours | 4.0%–8.9% | 6/6 |
+| 6 hours | 12.1%–18.5% | 6/6 |
 
-- Retrieval interval: 2025-10-01 through 2026-07-28 UTC.
-- 84,417 raw long-format rows and 28,800 processed site-hours.
-- Four streams: Dubai Motor City, Serena, Dubai Silicon Oasis, and The Greens.
-- Approximately 97–99% post-QC PM₂.₅ availability across the four streams.
-- No interpolation, forward fill, backward fill, or model-based imputation.
+![Macro MAE skill for each of the six configurations at 1, 3 and 6 hours](figures/macro_skill_by_horizon.png)
+
+All 18 macro skills are positive, and the gain grows with the forecast
+horizon. The results also have clear limits:
+
+- One-hour gains are small and less consistent across sites.
+- 41/72 site-level paired moving-block bootstrap 95% skill intervals lie wholly
+  above zero. No macro-level interval was computed, so no macro-level
+  significance claim is made.
+- 15/72 site–horizon–configuration results crossed the prespecified threshold
+  for worsening absolute mean bias. Lower MAE did not always mean lower bias.
+- Adding humidity and temperature (F3) helped gradient boosting more
+  consistently than Ridge.
+
+The [results write-up](RESULTS.md) covers the fixed HGB-F3 reference,
+transfer penalties, sensitivity checks and per-site results. The
+[aggregate tables](results/full_core_experiment_v0.2/aggregate/README.md)
+hold the machine-readable numbers behind every figure.
 
 ## Evaluation design
 
-The frozen experiment used four-site leave-one-site-out evaluation with
-chronological training, validation, and test periods. For each held-out site,
-learned-model fitting, scaling, feature selection, and hyperparameter selection
-used only the other three sites. Source-site validation selected
-hyperparameters using macro-site mean absolute error (MAE).
+```mermaid
+flowchart LR
+    A["3 source sensors<br/>(training sites)"] --> B["Fit, scale and tune<br/>each configuration"]
+    B --> C["Frozen model"]
+    D["Held-out sensor:<br/>readings available by forecast time"] --> C
+    C --> E["1, 3 and 6 h forecasts<br/>at the held-out sensor"]
+    E --> F["Score against persistence<br/>on identical timestamps"]
+```
 
-Issue-time PM2.5 history from the target sensor was allowed because it would be
-available when a forecast is issued. Future target readings and future
-temperature or humidity values were not used. Methods within each held-out
-site and horizon were evaluated on the same strict timestamp mask.
+Each of the four sensors takes one turn as the held-out site.
 
-The learned configurations were:
+- **Spatial split (leave one site out).** Each target-excluded model uses the
+  three source sites for fitting, scaling and hyperparameter tuning. The three
+  feature sets are predefined and evaluated separately. Hyperparameters are
+  chosen by unweighted mean site MAE on source-site validation data.
+- **Temporal split.** Chronological forecast-origin dates (UTC): training 2 Oct 2025 – 30 Apr
+  2026, validation 1 May – 15 Jun 2026, test 16 Jun – 27 Jul 2026. There is no
+  random split.
+- **Prediction-time inputs only.** Each configuration can use current and recent
+  PM₂.₅ measurements from the target sensor. F3 can also use its co-recorded
+  humidity and temperature up to forecast issue time. Feature construction uses
+  no future readings, interpolation, forward or backward fill, or lag and
+  rolling windows that cross data gaps.
+- **Fair comparison.** Within each held-out site and horizon, every method is
+  scored on the same timestamp mask.
+- **Configurations.** Ridge regression and histogram gradient boosting (HGB),
+  each with three feature sets. F1 is PM₂.₅ history. F2 adds Dubai-local
+  time-of-day terms. F3 adds co-recorded relative-humidity and temperature
+  history. Persistence and same-hour-previous-day are the baselines.
+- **Breakdowns.** The aggregate results give per-site, per-horizon and
+  per-configuration metrics (MAE, RMSE and bias),
+  transfer penalties and sensitivity checks. The separate seen-site comparison
+  fits on pre-test observations from all four sites.
 
-- Ridge regression with F1, F2, and F3;
-- histogram gradient boosting (HGB) with F1, F2, and F3.
+**Data:** hourly PM₂.₅, relative humidity and temperature from four OpenAQ
+community-sensor streams (Dubai Motor City, Serena, Dubai Silicon Oasis and The
+Greens), retrieved for 1 Oct 2025 – 28 Jul 2026 UTC. That is 84,417 raw rows and
+28,800 processed site-hours, with about 97–99% post-QC PM₂.₅ availability.
 
-F1 contains PM2.5 history. F2 adds Dubai-local sine and cosine time-of-day
-context. F3 adds co-recorded relative-humidity and temperature history. The
-models produced direct 1-, 3-, and 6-hour forecasts. Persistence and the same
-target hour on the previous day were the two baselines.
+## Engineering and reproducibility
 
-## Principal results
+- **Written protocol.** The analysis follows
+  [`protocols/full_core_experiment_v0.2.md`](protocols/full_core_experiment_v0.2.md).
+  The experiment code checks its SHA-256 hash before running.
+- **Integrity gates.** The pipeline checks the hashes of the processed data, the
+  raw retrieval and the pilot artifacts. It refuses to run if an input has
+  changed.
+- **Tests and CI.** 122 network-free tests use synthetic fixtures or saved aggregate
+  tables. GitHub Actions runs them on pushes and pull requests. They cover the data gate, feature construction, the
+  experiment pipeline, its leakage checklist and the aggregate analysis.
+  `tests/test_published_claims.py` checks the headline numbers in this README
+  against the saved result tables.
+- **Leakage checklist.** See
+  [`leakage_checklist.md`](results/full_core_experiment_v0.2/aggregate/leakage_checklist.md).
 
-The principal result covers all six target-excluded learned configurations:
+## Quickstart
 
-- **1 hour:** all six had positive macro-average persistence-relative MAE
-  skill, ranging from **1.0% to 4.0%**; **3/6** were positive at all four sites.
-- **3 hours:** all six had positive macro-average skill, ranging from
-  **4.0% to 8.9%**; **6/6** were positive at all four sites.
-- **6 hours:** all six had positive macro-average skill, ranging from
-  **12.1% to 18.5%**; **6/6** were positive at all four sites.
+Requires Python 3.11 or newer.
 
-The [results summary](RESULTS.md) also reports the fixed HGB-F3 comparison,
-site variation, uncertainty, sensitivity checks, transfer penalties, and bias
-limitations. The included tables and figures preserve the frozen submitted
-results; no experiments were rerun for this documentation update.
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
 
-![Persistence-relative MAE skill by held-out site, forecast horizon, and model configuration](results/full_core_experiment_v0.2/aggregate/site_horizon_skill_plot.png)
+# Run the test suite (no network access, no raw data needed)
+python -W error -m unittest discover -s tests -p "test_*.py"
 
-## Reproducibility
+# Redraw the README results chart from the saved aggregate table
+python scripts/plot_macro_skill.py
+```
 
-1. Create a Python 3.11+ environment and install `requirements.txt`.
-2. Run the synthetic, non-network tests:
+Rerunning the full experiment needs the raw OpenAQ data, which this repository
+does not redistribute. Retrieve it yourself through OpenAQ API v3, keep the API
+key out of files and command lines, and follow
+[REPRODUCIBILITY.md](REPRODUCIBILITY.md). An exact reproduction also requires
+the retrieved data to match the frozen hashes.
 
-   ```powershell
-   $env:PYTHONDONTWRITEBYTECODE = "1"
-   python -W error -m unittest discover -s tests -p "test_*.py" -v
-   Remove-Item Env:PYTHONDONTWRITEBYTECODE
-   ```
+## Repository layout
 
-3. Read [REPRODUCIBILITY.md](REPRODUCIBILITY.md) and the public runbooks before
-   retrieving or processing data.
-4. Obtain data independently through OpenAQ API v3. Do not place an API key in
-   a file or visible command-line argument.
+| Path | Contents |
+| --- | --- |
+| `src/` | OpenAQ data gate, feature construction, pilot, full experiment and aggregate analysis |
+| `tests/` | Network-free tests for the pipeline and published claims |
+| `scripts/` | Presentation scripts (the README chart) |
+| `figures/` | Presentation figures derived from the aggregate tables |
+| `protocols/` | The frozen study protocols |
+| `results/full_core_experiment_v0.2/aggregate/` | Saved aggregate tables, integrity summaries and original figures |
+| `docs/` | Runbooks and the [public-release checklist](docs/public_release_checklist.md) |
+| `data/` | Data-access guidance and manifest templates (no measurements) |
 
-Exact reproduction requires the omitted local data and integrity artifacts to
-match the frozen hashes. API availability, source corrections, and source
-terms may affect future retrievals. No live retrieval or experiment rerun was
-performed while preparing this public repository.
+## Limitations
 
-## Repository structure
+This study covers four community sensors over less than a year. It does not
+establish regulatory-grade or official air-quality measurement, AQI
+compliance, health-warning reliability, sensor calibration, pollution-source
+attribution, causal effects of humidity or temperature, citywide validity,
+deployment readiness or state-of-the-art performance. See
+[claim_boundaries.md](claim_boundaries.md).
 
-- `src/`: data-gate, feature, forecasting, and aggregate-analysis code;
-- `tests/`: synthetic non-network tests;
-- `protocols/`: byte-identical current v0.2 scientific protocols;
-- `docs/`: public technical runbooks;
-- `data/`: data-access guidance and safe manifest documentation;
-- `results/full_core_experiment_v0.2/aggregate/`: reviewed aggregate tables,
-  integrity summaries, and figures only.
+## Data, licensing and citation
 
-## Data access and attribution
+- Measurements were accessed through [OpenAQ API v3](https://docs.openaq.org/api)
+  and are not redistributed here. Users must follow the
+  [OpenAQ terms](https://docs.openaq.org/about/terms) and each provider's
+  licence. See [ATTRIBUTION.md](ATTRIBUTION.md).
+- Code in `src/`, `tests/` and `scripts/` is under the [MIT License](LICENSE).
+  Documentation and project-generated figures are under
+  [CC BY 4.0](LICENSE-DOCUMENTATION). See [LICENSING.md](LICENSING.md).
+- To cite this repository, use [CITATION.cff](CITATION.cff).
 
-The study used hourly PM2.5, relative-humidity, and temperature readings
-accessed through [OpenAQ API v3](https://docs.openaq.org/api). This repository
-does not redistribute those measurements. Independent users must comply with
-the [OpenAQ terms of use](https://docs.openaq.org/about/terms), attribute
-OpenAQ, inspect the licence metadata returned by the API, and follow the terms
-and attribution requirements of each underlying data provider.
-
-See [ATTRIBUTION.md](ATTRIBUTION.md) for the frozen provider, licence, and
-licence-specific attribution record.
-
-The data represent four community-sensor streams during the observed period.
-They are not claimed to be official Dubai air-quality or regulatory-monitoring
-data.
-
-## Licensing and citation
-
-- Original code under `src/` and `tests/` is available under the
-  [MIT License](LICENSE).
-- Original repository documentation and project-generated figures are
-  available under [CC BY 4.0](LICENSE-DOCUMENTATION), unless a file explicitly
-  states otherwise.
-- Third-party data and metadata remain governed by applicable OpenAQ and
-  upstream-provider terms; this repository does not redistribute measurement
-  rows.
-
-See [LICENSING.md](LICENSING.md) for the complete scope boundaries,
-[ATTRIBUTION.md](ATTRIBUTION.md) for data-source attribution, and
-[CITATION.cff](CITATION.cff) for repository citation metadata.
-
-## Limitations and claim boundaries
-
-The results do not establish regulatory-grade measurement, official AQI,
-clinical warning reliability, formal calibration, pollution-source
-attribution, causal humidity or temperature effects, complete neighbourhood
-exposure, citywide validity, deployment readiness, or state-of-the-art
-performance. The evaluation is limited to four devices and the observed
-period. See [claim_boundaries.md](claim_boundaries.md).
-
-## Testing and project status
-
-The curated public suite contains 117 synthetic non-network tests. They do not
-call OpenAQ or execute the frozen full-core entry point. Release-safety
-validation additionally checks Markdown links, secrets, personal information,
-status wording, and file size.
-
-Current project status is recorded in [STATUS.md](STATUS.md). The work has
-been accepted for poster presentation at IFIP-IoT 2026. The separate DECE 2026
-abstract and poster submission remains pending. The scientific results remain frozen.
+Project status and conference history are in [STATUS.md](STATUS.md).
