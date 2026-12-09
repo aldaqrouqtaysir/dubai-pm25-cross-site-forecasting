@@ -11,7 +11,7 @@ Accepted for poster presentation at [IFIP-IoT 2026](https://www.ifip-iotconferen
 ## Authors
 
 - **Taysir Al Daqrouq** — First author; Independent Researcher, Dubai, United Arab Emirates
-- **Balamurugan Balusamy** — Supervisor and co-author; School of Engineering and IT, Manipal Academy of Higher Education, Dubai Campus, Dubai, United Arab Emirates
+- **Prof. Balamurugan Balusamy** — Supervisor and co-author; Dean of School of Engineering and IT, Manipal Academy of Higher Education, Dubai Campus, Dubai, United Arab Emirates
 
 This public repository contains research code, protocols, and reviewed
 aggregate evidence. Conference submission files, raw measurements, processed
